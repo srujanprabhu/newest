@@ -1,6 +1,6 @@
 # Overview
 
-This is a modern Flask web application that serves as a company website with a contact form system. The application features a clean, responsive design using Bootstrap with a dark theme, and includes three main pages: Home, About, and Contact. The contact page includes a form for collecting user inquiries, which are stored in a database for later review. The application is designed to be deployment-ready with proper configuration management and database handling.
+This is a modern Flask web application that serves as a company website with a contact form system. The application features a clean, responsive design using Bootstrap with a dark theme, and includes three main pages: Home, About, and Contact. The contact page includes a form for collecting user inquiries, which are stored in a database for later review. The application is designed to be deployment-ready with proper configuration management and database handling. Includes comprehensive documentation in README.md.
 
 # User Preferences
 
